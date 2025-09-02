@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Denmo Agency | Ultra-Dynamic V4</title>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box;}
+body{font-family:'Cairo',sans-serif;background:#0f0f0f;color:#fff;scroll-behavior:smooth;overflow-x:hidden;}
+a{text-decoration:none;color:inherit;}
+header{position:fixed;width:100%;top:0;left:0;display:flex;justify-content:space-between;align-items:center;padding:15px 50px;z-index:1000;backdrop-filter:blur(6px);background:rgba(0,0,0,0.85);box-shadow:0 4px 40px rgba(0,0,0,0.6);transition:0.5s;}
+header.scrolled{background:rgba(0,0,0,0.95);}
+header .logo{font-size:28px;font-weight:700;color:#ffcc00;letter-spacing:1px;}
+nav a{margin:0 18px;font-weight:600;position:relative;transition:0.3s;}
+nav a::after{content:'';width:0%;height:3px;background:#ffcc00;position:absolute;bottom:-5px;left:0;transition:0.3s;}
+nav a:hover::after{width:100%;}
+.hero{position:relative;height:100vh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;overflow:hidden;}
+.hero::before{content:'';position:absolute;top:-50%;left:-50%;width:200%;height:200%;background:radial-gradient(circle,#ffcc0033,transparent 70%);animation:rotateBG 5s linear infinite;z-index:0;} /* أسرع وأكثر كثافة */
+.hero-content{position:relative;z-index:1;animation:fadeInUp 0.4s ease forwards;}
+.hero h1{font-size:70px;margin-bottom:20px;color:#ffcc00;text-shadow:0 0 25px #ffcc00,0 0 50px #ffaa00;}
+.hero p{font-size:26px;margin-bottom:40px;max-width:900px;margin:auto;text-shadow:0 0 12px #fff;}
+.hero button{background:linear-gradient(90deg,#ffcc00,#ffaa00);border:none;padding:20px 60px;font-size:22px;font-weight:700;border-radius:50px;cursor:pointer;color:#111;box-shadow:0 10px 40px rgba(255,204,0,0.6);transition:0.3s;}
+.hero button:hover{transform:scale(1.1);box-shadow:0 0 70px #ffcc00,0 0 140px #ffaa00;}
+section{padding:120px 20px 80px 20px;max-width:1300px;margin:auto;position:relative;}
+h2{text-align:center;font-size:46px;margin-bottom:60px;color:#ffcc00;position:relative;animation:fadeIn 0.4s ease forwards;}
+h2::after{content:'';display:block;width:100px;height:4px;background:#ffcc00;margin:15px auto 0;border-radius:2px;}
+.services,.contact,.portfolio,.team,.testimonials{display:flex;flex-wrap:wrap;justify-content:center;gap:35px;}
+.card{background:linear-gradient(145deg,#1c1c1c,#111);padding:35px 25px;border-radius:30px;min-width:240px;flex:1 1 280px;text-align:center;transition:0.3s;box-shadow:0 15px 60px rgba(255,204,0,0.25);perspective:1500px;transform-style:preserve-3d;position:relative;overflow:hidden;animation:fadeInUp 0.3s ease forwards;}
+.card::before{content:'';position:absolute;top:-50%;left:-50%;width:200%;height:200%;background:radial-gradient(circle, rgba(255,204,0,0.15), transparent 70%);animation:rotateBG 8s linear infinite;z-index:0;transform:rotate(0deg);}
+.card span{position:relative;z-index:1;}
+.card:hover{transform:translateY(-20px) rotateX(7deg) rotateY(5deg);box-shadow:0 20px 80px rgba(255,204,0,0.6);}
+.card a{color:#ffcc00;font-weight:700;font-size:18px;transition:0.3s;}
+.card a:hover{color:#ffaa00;text-shadow:0 0 15px #ffaa00;}
+footer{text-align:center;padding:60px 20px;background:#111;font-size:18px;color:#ccc;}
+footer a{color:#ffcc00;margin:0 12px;font-size:22px;transition:0.3s;}
+footer a:hover{color:#ffaa00;text-shadow:0 0 15px #ffaa00;}
+@keyframes fadeInUp{0%{opacity:0;transform:translateY(50px);}100%{opacity:1;transform:translateY(0);}}
+@keyframes fadeIn{0%{opacity:0;}100%{opacity:1;}}
+@keyframes rotateBG{0%{transform:rotate(0deg);}100%{transform:rotate(360deg);}}
+@media(max-width:992px){.hero h1{font-size:54px;}.hero p{font-size:22px;}}
+@media(max-width:768px){header{flex-direction:column;gap:10px;padding:15px 25px;}.hero h1{font-size:45px;}.hero p{font-size:18px;}}
+</style>
+</head>
+<body>
+
+<header id="header">
+  <div class="logo">Denmo Agency</div>
+  <nav>
+    <a href="#about">من نحن</a>
+    <a href="#services">خدماتنا</a>
+    <a href="#portfolio">أعمالنا</a>
+    <a href="#team">فريقنا</a>
+    <a href="#testimonials">آراء العملاء</a>
+    <a href="#contact">تواصل</a>
+  </nav>
+</header>
+
+<div class="hero" id="hero">
+  <div class="hero-content">
+    <h1>مرحبا بك في Denmo Agency</h1>
+    <p>شركة Denmo Agency – انبهار وحماس لا مثيل له</p>
+    <button id="startBtn">ابدأ الآن</button>
+  </div>
+</div>
+
+<section id="about">
+  <h2>من نحن</h2>
+  <p style="text-align:center;font-size:22px;max-width:900px;margin:auto;">
+    شركة Denmo Agency مجالاتها متعددة بقيادة إسلام محمد رئيس مجلس الإدارة. هدفنا خلق أحداث شبابية مبتكرة وتجارب لا تُنسى تجمع بين الحماس والإبداع.
+  </p>
+</section>
+
+<section id="services">
+  <h2>خدماتنا</h2>
+  <div class="services">
+    <div class="card"><span>🎉 تنظيم رحلات وحفلات</span></div>
+    <div class="card"><span>🛡 توفير أمن وحراسة</span></div>
+    <div class="card"><span>🚀 دعاية وإعلانات</span></div>
+    <div class="card"><span>🛻 Road Show & Dodge Ram</span></div>
+    <div class="card"><span>⛸ Skater Shows</span></div>
+    <div class="card"><span>🎧 Light & Sound Systems</span></div>
+  </div>
+</section>
+
+<section id="portfolio">
+  <h2>أعمالنا</h2>
+  <div class="portfolio">
+    <div class="card"><span>📸 مشروع 1</span></div>
+    <div class="card"><span>📸 مشروع 2</span></div>
+    <div class="card"><span>📸 مشروع 3</span></div>
+  </div>
+</section>
+
+<section id="team">
+  <h2>فريقنا</h2>
+  <div class="team">
+    <div class="card"><span>👤 إسلام محمد</span></div>
+    <div class="card"><span>👤 عضو فريق 1</span></div>
+    <div class="card"><span>👤 عضو فريق 2</span></div>
+  </div>
+</section>
+
+<section id="testimonials">
+  <h2>آراء العملاء</h2>
+  <div class="testimonials">
+    <div class="card"><span>“أفضل تجربة!”</span></div>
+    <div class="card"><span>“احترافي جدًا.”</span></div>
+    <div class="card"><span>“أنصح بالتعامل معهم.”</span></div>
+  </div>
+</section>
+
+<section id="contact">
+  <h2>تواصل معنا</h2>
+  <div class="contact">
+    <div class="card"><span>📞 +20 10 04555406</span></div>
+    <div class="card"><span>📞 01023485468</span></div>
+    <div class="card"><span>📞 +20 12 26964915</span></div>
+    <div class="card"><a href="https://wa.me/201004555406" target="_blank">راسلنا واتساب</a></div>
+  </div>
+</section>
+
+<footer>
+  © 2025 Denmo Agency | جميع الحقوق محفوظة
+  <br>🌐 🐦 📸
+</footer>
+
+<script>
+// Scroll effect للـ Header
+window.addEventListener('scroll', function(){
+  const header = document.getElementById('header');
+  if(window.scrollY > 50) header.classList.add('scrolled');
+  else header.classList.remove('scrolled');
+});
+
+// زر ابدأ الآن ينقلك لقسم من نحن
+document.getElementById('startBtn').addEventListener('click', function(){
+  document.getElementById('about').scrollIntoView({behavior:'smooth'});
+});
+</script>
+
+</body>
+</html>
